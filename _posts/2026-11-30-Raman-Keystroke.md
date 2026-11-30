@@ -4,7 +4,7 @@ title: "Raman Keystroke – Typing Speed Test"
 description: "A distraction-free typing speed test with custom paragraph libraries, live WPM & accuracy analytics, and interactive speed charts."
 filename: "index.html"
 language: "React • TypeScript • Vite"
-categories: [Education, Tools]
+categories: [Tools]
 subcategories: "Typing Test & Practice"
 external_url: "https://ramkargwal.github.io/Raman_keystroke/"
 ---
