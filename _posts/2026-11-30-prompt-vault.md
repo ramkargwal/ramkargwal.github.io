@@ -4,7 +4,7 @@ title: "Prompt Vault – AI Prompt Library"
 description: "Store, categorize, search, import/export, and copy AI prompts with one click."
 filename: "index.html"
 language: "React • TypeScript • Tailwind CSS"
-categories: [Tools, Productivity]
+categories: [Tools]
 subcategories: "Prompt Management"
 external_url: "https://ramkargwal.github.io/prompt-vault/"
 ---
