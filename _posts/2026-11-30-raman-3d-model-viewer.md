@@ -4,7 +4,7 @@ title: "Raman 3D Model Viewer – DEM & Terrain Inspector"
 description: "Interactive 3D DEM & glTF/GLB terrain viewer with real-time Z-axis exaggeration, flood simulation, live coordinate inspection, and high-resolution PNG export."
 filename: "index.html"
 language: "React • TypeScript • Three.js • Tailwind CSS • Vite"
-categories: [Tools, Visualization]
+categories: [Tools]
 subcategories: "3D Model & Terrain Viewer"
 external_url: "https://ramkargwal.github.io/raman-3d-model-viewer/"
 ---
