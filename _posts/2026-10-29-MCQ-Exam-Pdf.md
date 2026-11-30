@@ -4,7 +4,7 @@ title: "Raman MCQ & OMR Studio"
 description: "Create, randomize, and print 100-question OMR sheets, LaTeX math question papers, and answer keys."
 filename: "index.html"
 language: "React • TypeScript • Tailwind CSS • KaTeX"
-categories: [Education, Tools]
+categories: [Tools]
 subcategories: "OMR & Exam Paper Generator"
 external_url: "https://ramkargwal.github.io/Raman-MCQ-OMR-Studio/"
 ---
